@@ -1,4 +1,2 @@
-# genese
-# genese
-# genese
-# genese
+srijaanasrija
+git te
